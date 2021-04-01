@@ -17,7 +17,7 @@
   * [ ] Android / Chrome (if possible)
   * [ ] iOS / Safari (if possible)
 * [ ] Accessibility (DAC?)
-  * [ ] Voiceover testing with Safari
+  * [ ] VoiceOver testing with Safari
   * [ ] Keyboard navigation
     * [ ] Tabbing
     * [ ] Space/enter to select
